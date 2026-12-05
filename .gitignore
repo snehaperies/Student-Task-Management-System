@@ -1,0 +1,9 @@
+.vscode/
+*.log
+*.tmp
+.env
+.DS_Store
+Thumbs.db
+
+backend/db.php
+backend/test.php
