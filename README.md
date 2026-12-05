@@ -1,23 +1,19 @@
-# Student Task Management System
+# 📚 Student Task Management System
 
 A web-based application designed to help students organize, manage, and track their academic tasks efficiently.
 
-## Features
+## ✨ Features
 
-- Student Registration and Login
-- Secure Password Hashing
-- Personal Student Profile
-- Add, Edit, and Delete Tasks
-- Task Categories and Priorities
-- Task Status Management
-- Search and Filter Tasks
-- Sort Tasks
-- Upcoming Deadlines
-- Overdue Task Identification
-- Dashboard Statistics
-- Task Completion Progress
+- ➕ Add new academic tasks
+- ✏️ Edit existing tasks
+- 🗑️ Delete tasks
+- 📋 View all tasks
+- 🔍 Search tasks
+- 🏷️ Filter tasks by category and status
+- 📊 Dashboard with task statistics
+- 💾 Store task information in MySQL database
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 - HTML
 - CSS
@@ -26,19 +22,28 @@ A web-based application designed to help students organize, manage, and track th
 - MySQL
 - XAMPP
 
-## Installation
+## ⚙️ Installation and Setup
 
-1. Install and open XAMPP.
-2. Start Apache and MySQL.
-3. Copy the project folder into `xampp/htdocs/`.
-4. Import the project database using phpMyAdmin.
-5. Configure the database connection in `backend/db.php`.
-6. Open the application through localhost in your browser.
+1. Install XAMPP.
+2. Clone this repository:
 
-## Project Purpose
+   `git clone https://github.com/snehaperies/Student-Task-Management-System.git`
 
-This project aims to improve students' academic organization and time management by providing a centralized platform for managing academic activities.
+3. Move the project folder into the `htdocs` directory.
+4. Start Apache and MySQL using XAMPP.
+5. Create a MySQL database using phpMyAdmin.
+6. Import the project's SQL database file if included.
+7. Configure the database connection in the PHP backend.
+8. Open the application in your browser:
 
-## Developer
+   `http://localhost/Student-Task-Management-System/`
 
-Computer Science Undergraduate Project
+## 🎯 Project Purpose
+
+This project was developed to provide students with a simple and organized way to manage their academic responsibilities.
+
+## 👩‍💻 Developer
+
+**Sneha Peries**
+
+GitHub: https://github.com/snehaperies
